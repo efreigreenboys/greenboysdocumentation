@@ -1,0 +1,77 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="14.321933">
+<testsuite name="easybooking.spec.ts" timestamp="2026-12-15T18:56:25.680Z" hostname="" tests="11" failures="0" skipped="0" time="11.841" errors="0">
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-01 : Page d&apos;accueil et indicateur de sante connecte" classname="easybooking.spec.ts" time="3.028">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-02 : Protection des routes privees (redirection vers /connexion)" classname="easybooking.spec.ts" time="0.563">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-03 : Inscription complete, session ouverte et redirection vers /chambres" classname="easybooking.spec.ts" time="1.081">
+<properties>
+<property name="serial" value="">
+</property>
+<property name="anomalie-ANO-01" value="La banniere .notice de succes n&apos;apparait pas apres inscription (AuthPage.tsx:25 &lt;Navigate replace /&gt; ecrase location.state.notice).">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-04 : Filtrage multi-criteres des chambres (capacite et equipements)" classname="easybooking.spec.ts" time="0.536">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-05 : Reservation complete avec modale de confirmation et mise a jour disponibilite" classname="easybooking.spec.ts" time="0.997">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-06 : Consultation de l&apos;historique, onglets et modale de details" classname="easybooking.spec.ts" time="0.732">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-07 : Annulation d&apos;une reservation et liberation de la chambre" classname="easybooking.spec.ts" time="0.605">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-08 : Persistance de session au rechargement et deconnexion complete" classname="easybooking.spec.ts" time="0.536">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-09 : Affichage accessible d&apos;erreur sur identifiants invalides" classname="easybooking.spec.ts" time="0.446">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Suite E2E EasyBooking (TE2E-01 a TE2E-10) › TE2E-10 : Page 404 introuvable et echappement XSS dans le nom utilisateur" classname="easybooking.spec.ts" time="0.452">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="ANO-01 (XFAIL) : Banniere de succes d&apos;inscription ecrasee par &lt;Navigate replace /&gt;" classname="easybooking.spec.ts" time="2.865">
+<properties>
+<property name="fail" value="Bug connu ANO-01 dans AuthPage.tsx : &lt;Navigate to={destination} replace /&gt; ecrase location.state.notice.">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../greenboysfront/test-results/easybooking-ANO-01-XFAIL-B-39f33-rasee-par-Navigate-replace-/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

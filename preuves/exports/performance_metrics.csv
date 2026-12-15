@@ -1,0 +1,65 @@
+test_id,metric,value
+TP-01,count,100
+TP-01,min_ms,0.75
+TP-01,mean_ms,0.89
+TP-01,p50_ms,0.86
+TP-01,p95_ms,1.02
+TP-01,p99_ms,1.43
+TP-01,max_ms,1.75
+TP-02,unfiltered,"{""count"": 100, ""min_ms"": 1.22, ""mean_ms"": 1.63, ""p50_ms"": 1.51, ""p95_ms"": 2.19, ""p99_ms"": 5.25, ""max_ms"": 5.55}"
+TP-02,filtered,"{""count"": 100, ""min_ms"": 1.28, ""mean_ms"": 1.66, ""p50_ms"": 1.58, ""p95_ms"": 2.18, ""p99_ms"": 3.64, ""max_ms"": 4.77}"
+TP-03,register,"{""count"": 15, ""min_ms"": 32.31, ""mean_ms"": 34.06, ""p50_ms"": 33.17, ""p95_ms"": 38.3, ""p99_ms"": 40.63, ""max_ms"": 40.63}"
+TP-03,rooms,"{""count"": 15, ""min_ms"": 1.78, ""mean_ms"": 2.08, ""p50_ms"": 2.03, ""p95_ms"": 2.49, ""p99_ms"": 2.65, ""max_ms"": 2.65}"
+TP-03,reserve,"{""count"": 15, ""min_ms"": 1.71, ""mean_ms"": 2.47, ""p50_ms"": 1.88, ""p95_ms"": 3.93, ""p99_ms"": 8.38, ""max_ms"": 8.38}"
+TP-03,history,"{""count"": 15, ""min_ms"": 1.26, ""mean_ms"": 1.48, ""p50_ms"": 1.44, ""p95_ms"": 1.74, ""p99_ms"": 1.8, ""max_ms"": 1.8}"
+TP-03,cancel,"{""count"": 15, ""min_ms"": 1.37, ""mean_ms"": 1.66, ""p50_ms"": 1.57, ""p95_ms"": 1.98, ""p99_ms"": 2.67, ""max_ms"": 2.67}"
+TP-03,logout,"{""count"": 15, ""min_ms"": 0.95, ""mean_ms"": 1.12, ""p50_ms"": 1.06, ""p95_ms"": 1.34, ""p99_ms"": 1.46, ""max_ms"": 1.46}"
+TP-04,levels,"[{""vus"": 10, ""total_requests"": 100, ""duration_s"": 0.16, ""rps"": 619.01, ""errors_5xx"": 0, ""count"": 100, ""min_ms"": 2.39, ""mean_ms"": 13.18, ""p50_ms"": 11.06, ""p95_ms"": 29.56, ""p99_ms"": 81.39, ""max_ms"": 87.7}, {""vus"": 25, ""total_requests"": 250, ""duration_s"": 0.35, ""rps"": 719.38, ""errors_5xx"": 0, ""count"": 250, ""min_ms"": 4.26, ""mean_ms"": 29.13, ""p50_ms"": 23.43, ""p95_ms"": 89.13, ""p99_ms"": 125.27, ""max_ms"": 130.57}, {""vus"": 50, ""total_requests"": 500, ""duration_s"": 0.66, ""rps"": 755.28, ""errors_5xx"": 0, ""count"": 500, ""min_ms"": 14.37, ""mean_ms"": 55.59, ""p50_ms"": 46.91, ""p95_ms"": 145.57, ""p99_ms"": 206.7, ""max_ms"": 229.52}]"
+TP-05,levels,"[{""vus"": 5, ""duration_s"": 0.08, ""rps"": 63.37, ""errors_5xx"": 0, ""count"": 5, ""min_ms"": 58.32, ""mean_ms"": 62.41, ""p50_ms"": 62.24, ""p95_ms"": 65.7, ""p99_ms"": 65.7, ""max_ms"": 65.7}, {""vus"": 15, ""duration_s"": 0.21, ""rps"": 72.76, ""errors_5xx"": 0, ""count"": 15, ""min_ms"": 88.16, ""mean_ms"": 140.71, ""p50_ms"": 144.71, ""p95_ms"": 181.38, ""p99_ms"": 183.0, ""max_ms"": 183.0}, {""vus"": 25, ""duration_s"": 0.31, ""rps"": 80.97, ""errors_5xx"": 0, ""count"": 25, ""min_ms"": 130.22, ""mean_ms"": 214.56, ""p50_ms"": 216.13, ""p95_ms"": 289.33, ""p99_ms"": 292.29, ""max_ms"": 292.29}]"
+TP-06,status_counts,"{""409"": 29, ""201"": 1}"
+TP-06,errors_5xx,0
+TP-06,db_bookings_persisted,1
+TP-06,count,30
+TP-06,min_ms,27.12
+TP-06,mean_ms,36.81
+TP-06,p50_ms,36.78
+TP-06,p95_ms,41.58
+TP-06,p99_ms,42.55
+TP-06,max_ms,42.55
+TP-07,status_counts,"{""201"": 30}"
+TP-07,errors_5xx,0
+TP-07,count,30
+TP-07,min_ms,23.42
+TP-07,mean_ms,35.93
+TP-07,p50_ms,34.54
+TP-07,p95_ms,41.92
+TP-07,p99_ms,86.63
+TP-07,max_ms,86.63
+TP-08,status_counts,"{""409"": 9, ""200"": 1}"
+TP-08,errors_5xx,0
+TP-08,count,10
+TP-08,min_ms,10.53
+TP-08,mean_ms,13.67
+TP-08,p50_ms,13.63
+TP-08,p95_ms,16.21
+TP-08,p99_ms,16.21
+TP-08,max_ms,16.21
+TP-09,points,"[{""bookings_count"": 0, ""rooms_p50_ms"": 1.45, ""rooms_p95_ms"": 1.76, ""history_p50_ms"": 1.29, ""history_p95_ms"": 1.53}, {""bookings_count"": 100, ""rooms_p50_ms"": 1.57, ""rooms_p95_ms"": 1.79, ""history_p50_ms"": 1.44, ""history_p95_ms"": 1.7}, {""bookings_count"": 500, ""rooms_p50_ms"": 1.99, ""rooms_p95_ms"": 2.18, ""history_p50_ms"": 1.65, ""history_p95_ms"": 1.84}, {""bookings_count"": 1000, ""rooms_p50_ms"": 2.7, ""rooms_p95_ms"": 2.96, ""history_p50_ms"": 2.1, ""history_p95_ms"": 2.2}]"
+TP-10,vus,20
+TP-10,duration_s,10.02
+TP-10,total_requests,7532
+TP-10,rps,751.86
+TP-10,status_counts,"{""200"": 6426, ""201"": 460, ""409"": 646}"
+TP-10,errors_5xx,0
+TP-10,count,7532
+TP-10,min_ms,9.71
+TP-10,mean_ms,26.58
+TP-10,p50_ms,25.71
+TP-10,p95_ms,38.21
+TP-10,p99_ms,48.4
+TP-10,max_ms,126.53
+TP-11,pre_spike,"{""vus"": 5, ""rps"": 519.75, ""errors_5xx"": 0, ""count"": 50, ""min_ms"": 2.5, ""mean_ms"": 7.87, ""p50_ms"": 6.9, ""p95_ms"": 18.57, ""p99_ms"": 21.2, ""max_ms"": 21.2}"
+TP-11,spike,"{""vus"": 50, ""rps"": 512.43, ""errors_5xx"": 0, ""count"": 400, ""min_ms"": 8.04, ""mean_ms"": 84.11, ""p50_ms"": 77.91, ""p95_ms"": 179.45, ""p99_ms"": 231.37, ""max_ms"": 251.37}"
+TP-11,recovery,"{""vus"": 5, ""rps"": 555.66, ""errors_5xx"": 0, ""count"": 50, ""min_ms"": 4.54, ""mean_ms"": 7.67, ""p50_ms"": 6.88, ""p95_ms"": 14.37, ""p99_ms"": 22.88, ""max_ms"": 22.88}"
+TP-12,assets,"[{""path"": ""/assets/index-Ky729zUl.js"", ""content_encoding"": ""gzip"", ""decoded_bytes"": 286116, ""latency_ms"": 9.43}, {""path"": ""/assets/index-8CpsR3HY.css"", ""content_encoding"": ""gzip"", ""decoded_bytes"": 24094, ""latency_ms"": 0.89}]"
+TP-12,proxy_health,"{""count"": 50, ""min_ms"": 0.94, ""mean_ms"": 1.07, ""p50_ms"": 1.05, ""p95_ms"": 1.21, ""p99_ms"": 1.6, ""max_ms"": 1.6}"

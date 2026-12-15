@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="11" failures="0" errors="0" time="0.379525708">
+    <testsuite name="tests/Account.test.tsx" timestamp="2026-12-07T13:10:04.572Z" hostname="MacBook-Air-de-Hamza" tests="4" failures="0" errors="0" skipped="0" time="0.074186541">
+        <testcase classname="tests/Account.test.tsx" name="TU-17 : Composant de protection de routes Protected &gt; affiche l&apos;etat de chargement pendant la verification de session" time="0.052606292">
+        </testcase>
+        <testcase classname="tests/Account.test.tsx" name="TU-17 : Composant de protection de routes Protected &gt; redirige vers /connexion lorsque l&apos;utilisateur n&apos;est pas authentifie" time="0.013532875">
+        </testcase>
+        <testcase classname="tests/Account.test.tsx" name="TU-17 : Composant de protection de routes Protected &gt; affiche le message d&apos;alerte si la session a expire ou si le serveur est en erreur" time="0.004932333">
+        </testcase>
+        <testcase classname="tests/Account.test.tsx" name="TU-17 : Composant de protection de routes Protected &gt; affiche le contenu protege lorsque l&apos;utilisateur est connecte" time="0.001441375">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/AuthPage.test.tsx" timestamp="2026-12-07T13:10:04.573Z" hostname="MacBook-Air-de-Hamza" tests="2" failures="0" errors="0" skipped="0" time="0.226392792">
+        <testcase classname="tests/AuthPage.test.tsx" name="TU-18 : Composant AuthPage (inscription, connexion et erreurs API) &gt; soumet le formulaire de connexion et appelle accept() puis redirige vers /chambres" time="0.134599834">
+        </testcase>
+        <testcase classname="tests/AuthPage.test.tsx" name="TU-18 : Composant AuthPage (inscription, connexion et erreurs API) &gt; affiche le message d&apos;erreur API dans un role alert en cas d&apos;echec d&apos;inscription (409)" time="0.089360625">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/api.test.ts" timestamp="2026-12-07T13:10:04.573Z" hostname="MacBook-Air-de-Hamza" tests="5" failures="0" errors="0" skipped="0" time="0.078946375">
+        <testcase classname="tests/api.test.ts" name="TU-13 : Utilitaires de formatage et de dates &gt; formate les montants en euros FR, les dates, les equipements et ajoute des jours" time="0.068811625">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="TU-14 : Client HTTP api() (200, 204, 422, panne reseau) &gt; retourne le JSON sur 200 et undefined sur 204" time="0.003712291">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="TU-14 : Client HTTP api() (200, 204, 422, panne reseau) &gt; formate les erreurs de validation 422 et remonte ApiError(0) en cas d&apos;erreur reseau" time="0.001491209">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="TU-15 : Gestion d&apos;expiration de session (event session-expired) &gt; emet session-expired sur 401 hors /auth/* mais pas sur /auth/login" time="0.000954292">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="TU-16 : Verification de sante getHealth() &gt; parse 200 ok, 503 unavailable et rejette un payload invalide" time="0.001798083">
+        </testcase>
+    </testsuite>
+</testsuites>

@@ -1,0 +1,39 @@
+{
+  "openapi_exposed": {
+    "docs_status": 200,
+    "openapi_status": 200,
+    "severity": "Faible",
+    "recommendation": "Desactiver /docs et /openapi.json en production (docs_url=None)."
+  },
+  "password_spraying_unthrottled": {
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ],
+    "throttled": false,
+    "severity": "Moyenne",
+    "recommendation": "Ajouter un rate-limit par IP en complement du rate-limit par e-mail."
+  },
+  "register_unthrottled": {
+    "created_in_burst": 6,
+    "throttled": false,
+    "severity": "Moyenne",
+    "recommendation": "Limiter le nombre d'inscriptions par IP/minute (ex: 5/min)."
+  },
+  "username_accepts_html_chars": {
+    "accepted": true,
+    "mitigated_by": "Echappement natif React JSX + CSP script-src 'self' + X-Content-Type-Options: nosniff",
+    "severity": "Faible",
+    "recommendation": "Restreindre username par regex metier (lettres, chiffres, espaces, tirets)."
+  },
+  "cookie_secure_default_false": {
+    "cookie_secure": false,
+    "severity": "Information / Prod",
+    "recommendation": "Forcer COOKIE_SECURE=true en production derriere TLS/HTTPS."
+  }
+}
